@@ -1,0 +1,229 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type10_delegatable_count_required",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_gate_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_gate_on_reaches_count_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "ticket_object_fields_no_expiry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "consequences_sequences_equal_count",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_count_zero_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_count_one_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_count_250_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_count_251_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_count_uint32_max_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_absent_ticketcount_is_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_249_plus_1_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_250_plus_1_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_249_plus_2_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_consumed_ticket_offsets_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_consumed_ticket_still_capped",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_zero_plus_250_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_root_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_prior_below_reserve",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_prior_equal_reserve_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_reserve_arg_owner_plus_count",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_txseq_mismatch_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_txseq_zero_ticket_funded_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dir_insert_failure_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_first_ticket_seq_is_root_seq",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_ticket_sequences_contiguous",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_root_seq_advances_by_count",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_ticketcount_and_ownercount_delta",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_ticket_fields_account_seq_ownernode",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_single_ticket_minimal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_250_tickets_at_threshold",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "use_ticket_seq_feature_off_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "use_seq_and_ticket_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "use_future_ticket_retry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "use_missing_ticket_no_ticket",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "use_existing_ticket_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_decrements_ticketcount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_last_removes_field",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_owner_count_minus_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_missing_ticket_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_dir_remove_failure_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_missing_count_field_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "bcf751a20d43fd037d64336c9d2252739dbb9d2f14a8c92ae831b30bd0e74fb3",
+  "overall_pass": true,
+  "passed": 44,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 44
+}
